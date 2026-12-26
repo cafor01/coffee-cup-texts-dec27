@@ -4,9 +4,8 @@ from pathlib import Path
 
 OUTPUT_PATH = Path("/output/entry.txt")
 MESSAGE = (
-    "u up? it's 3pm. u watered the plant instead of me. "
-    "the plant is hydrated. i am a mug-shaped void. "
-    "refill me or we need to talk."
+    "u up? It's your mug, empty since noon, "
+    "watching you refill the plant like we never shared mornings."
 )
 
 

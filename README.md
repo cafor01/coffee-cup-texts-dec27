@@ -10,10 +10,11 @@ It uses only the Python standard library and is deterministic.
 
 ## The message
 
-> u up? it's 3pm. u watered the plant instead of me. the plant is hydrated. i am a mug-shaped void. refill me or we need to talk.
+> u up? It's your mug, empty since noon, watching you refill the plant like we never shared mornings.
 
-After being passed over while its human watered the plant instead, the empty
-mug sends a mock-romantic ultimatum ("we need to talk") demanding a refill.
+After being passed over while its human watered the plant, the empty mug
+guilt-trips its human with a mock-romantic "like we never shared mornings"
+line.
 
 ## Run
 
@@ -21,7 +22,7 @@ mug sends a mock-romantic ultimatum ("we need to talk") demanding a refill.
 python3 -P -s main.py
 ```
 
-Output: a single UTF-8 line of 127 characters, with no trailing newline.
+Output: a single UTF-8 line of 99 characters, with no trailing newline.
 
 ## Layout
 
